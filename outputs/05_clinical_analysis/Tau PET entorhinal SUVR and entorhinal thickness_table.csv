@@ -1,0 +1,5 @@
+patients,variable,cluster 3,cluster 0,cluster 2,cluster 1,p across clusters,1 vs 2: effect size,1 vs 2: p
+All patients,Tau PET entorhinal SUVR,1.17 [1.10-1.40] (n=100),1.21 [1.10-1.38] (n=452),2.35 [1.93-2.61] (n=46),1.98 [1.78-2.48] (n=8),1.2e-27,-0.21,0.3681
+All patients,Entorhinal thickness (mm),3.20 [3.02-3.35] (n=106),3.15 [2.95-3.32] (n=472),2.64 [2.47-2.86] (n=39),2.80 [2.69-2.89] (n=9),1.9e-16,0.19,0.398
+AD only,Tau PET entorhinal SUVR,-,1.63 [1.24-2.05] (n=42),2.37 [1.97-2.72] (n=42),1.98 [1.84-2.50] (n=7),1.6e-06,-0.21,0.3916
+AD only,Entorhinal thickness (mm),-,2.73 [2.44-2.95] (n=41),2.55 [2.35-2.74] (n=32),2.84 [2.58-2.91] (n=8),0.21,0.34,0.1534
