@@ -14,7 +14,7 @@ Analysis notebooks: PCA of the heatmaps, selection of the clustering configurati
 
 ## Run order
 
-Run the notebooks following their numbers. Each step motivates the choices made in the next one:
+Run the notebooks following their numberas. Each step motivates the choices made in the next one:
 
 1. **`01_pca.ipynb`**: explore the main directions of variation of the heatmaps.
 2. **`02_grid_search.ipynb`**: compare the clustering configurations and rank them.
@@ -23,6 +23,18 @@ Run the notebooks following their numbers. Each step motivates the choices made 
 5. **`05_clinical_analysis.ipynb`**: characterise the final clusters (K-Means, k = 4) with the clinical variables.
 
 No notebook reads the files produced by another one: each loads the data and recomputes what it needs. The order is therefore the logical order of the analysis, and any notebook can also be run on its own, from the first cell to the last.
+
+## Outputs
+
+The `outputs/` folder contains the figures and tables saved by the notebooks, one sub-folder per notebook (created automatically on the first run).
+
+| Folder | Content |
+|---|---|
+| `outputs/01_pca/` | Loading maps of PC1-PC3 (`pcN_loading_map.png`, `pc1_pc2_pc3_loading_maps.png`), mean maps of low vs high scores (`pcN_low_vs_high.png`), most extreme subjects (`pcN_extreme_subjects.png`), PC1-PC2 scatter coloured by LL_AD - LL_CN (`ll_diff_across_pc1_pc2.png`), correlations between PCs and LL (`pc_ll_correlations.csv`) |
+| `outputs/02_grid_search/` | `grid_search_completa_20.csv`: grid search A (294 configurations, 20 repetitions). `grid_search_completa.csv`: grid search B (120 configurations, 50 repetitions). `grid_search_profondita.csv`: grid B with the Kendall and Tukey depth values and rankings (an Excel file if `openpyxl` is installed) |
+| `outputs/03_clustering/` | PC scatter plots (`*_pc_pairs_palette.png`), mean maps per cluster (`mean_maps_palette_*.png`), LL_AD - LL_CN per cluster (`ll_ad_cn_by_cluster_*.png`) with pairwise tests (`ll_pairwise_mannwhitney_holm.csv`), misclassified subjects per cluster (`misclassified_by_cluster.csv`), SSIM between clusters (`similarity_between_clusters_SSIM_*.png`), sensitivity to the number of PCA components (`sensitivity_*.png`, `sensitivity_metrics.csv`). Files are named after the method (`ward`, `kmeans`) and k (`k4-5`) |
+| `outputs/04_coassignment/` | Co-assignment matrix (`co_assignment_matrix.png`), mean maps of the four consensus groups (`consensus_groups_mean_maps.png`), stability per map and per group (`local_stability_per_map.csv`, `stability_per_group.csv`) |
+| `outputs/05_clinical_analysis/` | One figure per variable (`Diagnosis.png`, `Sex_by_cluster.png`, `APOE4.png` and one for each group of continuous variables), with the summary table (`*_table.csv`: counts or median [Q1-Q3] per cluster) and, for continuous variables, the pairwise post hoc tests (`*_posthoc.csv`) |
 
 ## Data
 
