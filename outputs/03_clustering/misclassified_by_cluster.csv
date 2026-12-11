@@ -1,0 +1,19 @@
+combination,cluster,AD correct,AD->CN (missed AD),CN correct,CN->AD (false alarm)
+ward_k4,0,144,3,1,6
+ward_k4,1,0,3,156,0
+ward_k4,2,129,75,460,8
+ward_k4,3,36,0,0,0
+ward_k5,0,0,3,156,0
+ward_k5,1,128,3,1,5
+ward_k5,2,129,75,460,8
+ward_k5,3,36,0,0,0
+ward_k5,4,16,0,0,1
+kmeans_k4,0,130,75,498,9
+kmeans_k4,1,42,0,0,1
+kmeans_k4,2,137,3,3,4
+kmeans_k4,3,0,3,116,0
+kmeans_k5,0,25,1,0,1
+kmeans_k5,1,0,3,107,0
+kmeans_k5,2,36,0,0,0
+kmeans_k5,3,90,75,507,7
+kmeans_k5,4,158,2,3,6

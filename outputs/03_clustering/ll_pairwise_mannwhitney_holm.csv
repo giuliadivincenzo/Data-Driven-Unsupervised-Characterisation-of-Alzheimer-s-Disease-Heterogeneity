@@ -1,0 +1,33 @@
+method,k,cluster_1,cluster_2,p_raw,p_holm
+ward,4,Strongly CN-like,Weakly CN-like,3.1163641393173333e-60,1.5581820696586666e-59
+ward,4,Strongly CN-like,Weakly AD-like,1.0665633270162475e-52,4.26625330806499e-52
+ward,4,Strongly CN-like,Strongly AD-like,8.087205733861922e-21,1.6174411467723843e-20
+ward,4,Weakly CN-like,Weakly AD-like,1.7462367252350078e-70,1.0477420351410047e-69
+ward,4,Weakly CN-like,Strongly AD-like,2.1719016666226534e-23,6.51570499986796e-23
+ward,4,Weakly AD-like,Strongly AD-like,5.690048016241032e-08,5.690048016241032e-08
+ward,5,Strongly CN-like,Weakly CN-like,3.1163641393173333e-60,2.8047277253856e-59
+ward,5,Strongly CN-like,Weakly AD-like,1.1713269096975167e-49,9.370615277580133e-49
+ward,5,Strongly CN-like,Strongly AD-like,8.087205733861922e-21,4.8523234403171533e-20
+ward,5,Strongly CN-like,Left Strongly AD-like,1.3232996937127862e-11,5.293198774851145e-11
+ward,5,Weakly CN-like,Weakly AD-like,8.851605756183509e-63,8.85160575618351e-62
+ward,5,Weakly CN-like,Strongly AD-like,2.1719016666226534e-23,1.5203311666358574e-22
+ward,5,Weakly CN-like,Left Strongly AD-like,1.8275465712625127e-12,9.137732856312563e-12
+ward,5,Weakly AD-like,Strongly AD-like,5.7692394065784474e-11,1.4821671090420176e-10
+ward,5,Weakly AD-like,Left Strongly AD-like,4.9405570301400584e-11,1.4821671090420176e-10
+ward,5,Strongly AD-like,Left Strongly AD-like,0.008310863822453864,0.008310863822453864
+kmeans,4,Strongly CN-like,Weakly CN-like,8.532407060886466e-56,4.266203530443233e-55
+kmeans,4,Strongly CN-like,Weakly AD-like,1.567217078019854e-44,6.268868312079416e-44
+kmeans,4,Strongly CN-like,Strongly AD-like,2.9381358675220113e-22,5.8762717350440225e-22
+kmeans,4,Weakly CN-like,Weakly AD-like,1.380097683403384e-67,8.280586100420304e-67
+kmeans,4,Weakly CN-like,Strongly AD-like,1.2632075165136195e-27,3.789622549540858e-27
+kmeans,4,Weakly AD-like,Strongly AD-like,1.578993035214406e-11,1.578993035214406e-11
+kmeans,5,Strongly CN-like,Weakly CN-like,5.520549179342076e-52,4.9684942614078685e-51
+kmeans,5,Strongly CN-like,Weakly AD-like,3.708549634559367e-45,2.9668397076474935e-44
+kmeans,5,Strongly CN-like,Strongly AD-like,2.528717920486961e-19,1.5172307522921766e-18
+kmeans,5,Strongly CN-like,Left Strongly AD-like,1.0896915513409585e-15,4.358766205363834e-15
+kmeans,5,Weakly CN-like,Weakly AD-like,4.179715238477971e-81,4.179715238477971e-80
+kmeans,5,Weakly CN-like,Strongly AD-like,7.487825251443096e-24,5.2414776760101674e-23
+kmeans,5,Weakly CN-like,Left Strongly AD-like,2.2830811550723476e-17,1.1415405775361738e-16
+kmeans,5,Weakly AD-like,Strongly AD-like,2.32137015112387e-13,6.964110453371609e-13
+kmeans,5,Weakly AD-like,Left Strongly AD-like,1.1907738524214442e-12,2.3815477048428884e-12
+kmeans,5,Strongly AD-like,Left Strongly AD-like,0.3073334087920364,0.3073334087920364
